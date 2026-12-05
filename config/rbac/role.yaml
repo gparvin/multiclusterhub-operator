@@ -765,6 +765,17 @@ rules:
   - list
   - watch
 - apiGroups:
+  - cert-manager.io
+  resources:
+  - certificates
+  - clusterissuers
+  - issuers
+  verbs:
+  - create
+  - get
+  - list
+  - watch
+- apiGroups:
   - certificates.k8s.io
   resources:
   - certificatesigningrequests
@@ -1149,6 +1160,7 @@ rules:
   - metal3.io
   resources:
   - baremetalhosts
+  - hostnetworkattachments
   verbs:
   - create
   - delete
